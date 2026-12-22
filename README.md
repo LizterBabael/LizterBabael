@@ -27,14 +27,7 @@ I'm working toward becoming a well-rounded software engineer who understands the
 - 💻 Interests: Full-stack development, backend engineering, system design, and databases
 - 🧠 Approach: Understand the fundamentals, build with intention, and keep improving
 - 🚀 Goal: Create dependable software and grow into an adaptable software engineer
-⚙️ What I'm Building
-🚚 Automated Fleet Management System
-A capstone project focused on improving fleet operations through real-time truck tracking, trip monitoring, and connected admin/driver workflows.
-Area	Focus
-Live tracking	Real-time truck locations, trip monitoring, and map visualization
-Operations	Admin and driver workflows, trip management, and fleet information
-Backend	.NET APIs, PostgreSQL, and SignalR real-time communication
-Engineering	Maintainable architecture, reliable features, and practical problem-solving
+
 <p>
   <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
