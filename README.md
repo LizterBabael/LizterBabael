@@ -41,18 +41,6 @@ I am passionate about understanding how software works from the frontend to the 
 🤝 Open to learning, collaboration, and new opportunities
 
 
-
-| Feature | Description |
-|:---|:---|
-| 📍 Live Tracking | Real-time truck locations and map visualization |
-| 🚛 Trip Management | Trip monitoring and fleet operations |
-| 👨‍💻 Admin & Driver | Role-based workflows and management |
-| 🔌 Backend APIs | REST APIs and real-time communication |
-| 🗺️ Mapping | Interactive maps and location tracking |
-
-Technologies:** React, TypeScript, C#, .NET, PostgreSQL, SignalR, Docker.
-
-
 🧰 Tech Stack & Tools
 
 <p align="center">
@@ -106,19 +94,6 @@ Technologies:** React, TypeScript, C#, .NET, PostgreSQL, SignalR, Docker.
   <i>Consistency over intensity. Every commit is another step forward.</i>
 </p>
 
----
-
-🎌 Anime Corner
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2500&pause=900&color=C4B5FD&center=true&vCenter=true&repeat=true&width=600&height=45&lines=ONE+MORE+EPISODE%3F;ANIME+AFTER+CODE;KEEP+LEARNING%2C+KEEP+GROWING;EVERY+JOURNEY+STARTS+WITH+ONE+STEP." alt="Anime-inspired typing animation" />
-</p>
-
-<p align="center">
-  <i>Because life isn't all about debugging. Sometimes, it's about enjoying the story.</i>
-</p>
-
----
 
 🌱 Beyond the Code
 
