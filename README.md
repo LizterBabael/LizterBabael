@@ -1,8 +1,4 @@
-<!--
-  LIZTER KIETH DANIEL BABAEL — GitHub Profile README
-  Replace every occurrence of YOUR_GITHUB_USERNAME with your actual GitHub username.
-  The animated header and typing text work immediately; GitHub stat cards load after the username is replaced.
---><p align="center">
+<!-- LIZTER KIETH DANIEL BABAEL — GitHub Profile README --><p align="center">
   <img
     src="https://capsule-render.vercel.app/api?type=waving&color=0:090B1A,35:1E1B4B,70:5B21B6,100:8B5CF6&height=250&section=header&text=LIZTER%20KIETH%20DANIEL%20BABAEL&fontSize=31&fontColor=FFFFFF&fontAlignY=36&desc=ASPIRING%20FULL-STACK%20DEVELOPER&descSize=15&descAlignY=58&animation=twinkling"
     width="100%"
@@ -14,11 +10,9 @@
     alt="Animated introduction and developer tagline"
   />
 </p><p align="center">
-  <a href="https://github.com/YOUR_GITHUB_USERNAME">
-    <img src="https://img.shields.io/badge/GitHub-Profile-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=PROFILE%20VIEWS&color=8B5CF6&style=for-the-badge" alt="Profile views" />
   <img src="https://img.shields.io/badge/FOCUS-FULL--STACK%20DEVELOPMENT-6D28D9?style=for-the-badge" alt="Focus: Full-stack development" />
+  <img src="https://img.shields.io/badge/STATUS-ALWAYS%20LEARNING-8B5CF6?style=for-the-badge" alt="Always learning" />
+  <img src="https://img.shields.io/badge/OPEN%20TO-COLLABORATE-4C1D95?style=for-the-badge" alt="Open to collaborate" />
 </p>✦ About Me
 Hey! I'm Lizter Kieth Daniel Babael, an IT student and aspiring full-stack developer who enjoys turning ideas into useful software.
 
@@ -40,20 +34,20 @@ I'm working toward becoming a well-rounded software engineer who understands the
   <img src="https://skillicons.dev/icons?i=ts,js,react,html,css,cs,dotnet,java,kotlin,postgres,docker,git,github,vscode,androidstudio&perline=5" alt="Technologies and tools: TypeScript, JavaScript, React, HTML, CSS, C sharp, .NET, Java, Kotlin, PostgreSQL, Docker, Git, GitHub, VS Code, and Android Studio" />
 </p><p align="center"><sub>Tools and technologies I use and continue to explore through coursework and hands-on projects.</sub></p>📊 GitHub Overview
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&include_all_commits=true&rank_icon=github&theme=tokyonight&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C9D1D9" alt="GitHub statistics" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&langs_count=8&theme=tokyonight&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" alt="Most used programming languages" />
+  <img src="./metrics.svg" width="100%" alt="GitHub overview with activity, contribution calendar, languages, repositories, and achievements" />
 </p>🔥 Contribution Streak
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=F59E0B&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=8B949E" alt="GitHub contribution streak statistics" />
-</p>📈 Contribution Activity
+  <img src="./streak.svg" width="100%" alt="Contributions in the past 12 months, current streak, and longest streak within the same period" />
+</p>🐍 Contribution Snake
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0D1117&color=C9D1D9&line=8B5CF6&point=FFFFFF&area=true&area_color=6D28D9&hide_border=true&custom_title=Contribution%20Activity" width="100%" alt="GitHub contribution activity graph" />
-</p>🏆 GitHub Achievements
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" alt="GitHub profile trophies and achievements" />
+  <img src="./assets/github-snake-dark.svg" width="100%" alt="Animated snake moving across the GitHub contribution grid" />
+</p><p align="center">
+  <sub>These panels are generated from your GitHub account by repository workflows. No username placeholders or third-party stat-card embeds are used here.</sub>
 </p>🎌 Anime Corner
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2400&pause=900&color=C4B5FD&center=true&vCenter=true&repeat=true&width=650&height=42&lines=ONE+MORE+EPISODE%3F;ANIME+AFTER+CODE;A+LITTLE+INSPIRATION+BETWEEN+BUILDS" alt="Animated anime corner text" />
+</p><p align="center">
+  <img src="./anime.svg" width="100%" alt="AniList anime watchlist and favorites panel" />
 </p>Anime is one of my favorite ways to unwind after a coding session. Always happy to discover a new series or talk about a favorite one.
 🌱 Beyond the Code
 - 🎮 Enjoy exploring games, creative projects, and technology.
