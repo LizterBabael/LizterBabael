@@ -35,9 +35,13 @@ Hey! I'm **Lizter Kieth Daniel Babael**, an IT student and aspiring full-stack d
 I am passionate about understanding how software works from the frontend to the backend. I enjoy building applications, solving problems, exploring new technologies, and continuously improving my engineering skills.
 
 🎓 Information Technology student
+
 💻 Interested in full-stack and backend development
+
 🧠 Learning software architecture, databases, and system design
+
 🚀 Building practical projects to strengthen my engineering skills
+
 🤝 Open to learning, collaboration, and new opportunities
 
 
