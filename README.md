@@ -51,22 +51,6 @@ I am passionate about understanding how software works from the frontend to the 
   <sub>Technologies I use and continue to explore through hands-on development.</sub>
 </p>
 
----
-
-## 📊 GitHub Overview
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C9D1D9"
-    height="180"
-    alt="GitHub statistics"
-  />
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&langs_count=8&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9"
-    height="180"
-    alt="Most used programming languages"
-  />
-</p>
 
 🔥 Contribution Streak
 
@@ -77,32 +61,6 @@ I am passionate about understanding how software works from the frontend to the 
     alt="GitHub contribution streak"
   />
 </p>
-
-📈 Contribution Activity
-
-<p align="center">
-  <a href="https://github.com/YOUR_GITHUB_USERNAME">
-    <img
-      src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_GITHUB_USERNAME&theme=github_dark"
-      width="100%"
-      alt="GitHub contribution activity overview"
-    />
-  </a>
-</p>
-
-<p align="center">
-  <i>Consistency over intensity. Every commit is another step forward.</i>
-</p>
-
-
-🌱 Beyond the Code
-
-🎮 Exploring games and creative technology.
-🎌 Watching anime and discovering new stories.
-🛠️ Experimenting with new development tools.
-📚 Continuously learning and improving.
-🤝 Connecting with developers and sharing knowledge.
-
 
 
 🤝 Let's Connect
