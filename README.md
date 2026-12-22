@@ -45,6 +45,8 @@ I am passionate about understanding how software works from the frontend to the 
 🤝 Open to learning, collaboration, and new opportunities
 
 
+
+
 🧰 Tech Stack & Tools
 
 <p align="center">
